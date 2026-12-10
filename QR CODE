@@ -1,0 +1,6 @@
+import qrcode
+data="https://laravel-livewire.com/"
+qr=qrcode.make(data)
+qr.save("lwwebsiteqr.png")
+qr.show()
+print("QR code Generated successfully")
