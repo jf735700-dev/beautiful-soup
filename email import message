@@ -1,0 +1,17 @@
+from email import message
+
+from plyer import notification
+import time
+notification.notify(
+    title = "python notification",
+    message="your tasks has been successfully!",
+    app_name="python application",
+    timeout=10
+)
+print("notification sent")
+while True:
+    notification.notify(
+        title = "Exam Reminder",
+        message="your python exam preparation starts now!",
+        timeout=-5)
+    time.sleep(60)
