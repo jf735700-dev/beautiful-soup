@@ -1,0 +1,20 @@
+import pandas as pd
+data={
+    "Name":["Arum","priya","Kumar","Divya","Ravi"],
+    "python":[85,90,65,95,75],
+    "Java":[80,85,70,90,80],
+    "SQL":[75,95,60,85,90]}
+df=pd.DataFrame(data)
+print("STUDENT MARKS")
+print(df)
+df["Total"]=df[["python","Java","SQL"]].sum(axis=1)
+df["Average"]=df[["python","Java","SQL"]].mean(axis=1)
+print("\nSTUDENT RESULT")
+print(df)
+topper=df.loc[df["Total"]==df["Total"].max()]
+print("\nTOPPER DETAILS")
+print(topper)
+print("\nSTUDENTS ABOVE 80 AVERAGE")
+print(df[df["Average"]>80])
+df.to_csv("students_marks.csv",index=False)
+print("\nCSV File created successfully")
