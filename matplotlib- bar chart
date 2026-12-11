@@ -1,0 +1,8 @@
+import matplotlib .pyplot as plt
+students=["Arun","Priya","Kumar","Divya","Ravi"]
+marks=[75,90,65,95,80]
+plt.bar(students,marks,color="skyblue")
+plt.title("Students marks comparison")
+plt.xlabel("Students")
+plt.ylabel("Marks")
+plt.show()
